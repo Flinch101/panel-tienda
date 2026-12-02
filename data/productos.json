@@ -57,7 +57,9 @@
             "XL": 1,
             "XXL": 1
           },
-          "fotos": []
+          "fotos": [
+            "rem1-roja-1.webp"
+          ]
         }
       ],
       "colores": [
@@ -126,11 +128,26 @@
           "fotos": [
             "rem2-blanca-1.webp"
           ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem2-color-1.webp",
+            "rem2-color-2.webp"
+          ]
         }
       ],
       "colores": [
         "Negra",
-        "Blanca"
+        "Blanca",
+        "Roja"
       ],
       "talles": [
         "S",
@@ -140,11 +157,11 @@
         "XXL"
       ],
       "stock": {
-        "S": 2,
-        "M": 2,
-        "L": 2,
-        "XL": 2,
-        "XXL": 2
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
