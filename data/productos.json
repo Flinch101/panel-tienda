@@ -105,8 +105,10 @@
           "color": "Negra",
           "stock": {
             "M": 1,
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem2-negra-1.webp"
@@ -115,8 +117,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem2-blanca-1.webp"
@@ -128,14 +133,18 @@
         "Blanca"
       ],
       "talles": [
+        "S",
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "M": 1,
-        "L": 0,
-        "XL": 0
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -163,8 +172,10 @@
           "color": "Blanca",
           "stock": {
             "M": 1,
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "S": 1,
+            "XL": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem3-blanca-1.webp"
@@ -174,7 +185,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem3-negra-1.webp"
@@ -183,7 +197,11 @@
         {
           "color": "Roja",
           "stock": {
-            "M": 1
+            "M": 1,
+            "S": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem3-roja-1.webp"
@@ -196,14 +214,18 @@
         "Roja"
       ],
       "talles": [
+        "S",
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "M": 2,
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -231,8 +253,10 @@
           "color": "Blanca",
           "stock": {
             "M": 1,
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem4-blanca-1.webp"
@@ -242,7 +266,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem4-negra-1.webp"
@@ -254,14 +281,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "M": 1,
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -289,8 +320,10 @@
           "color": "Blanca",
           "stock": {
             "S": 1,
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem5-blanca-1.webp"
@@ -300,7 +333,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem5-negra-1.webp"
@@ -313,13 +349,17 @@
       ],
       "talles": [
         "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "S": 1,
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -347,7 +387,10 @@
           "color": "Blanca",
           "stock": {
             "L": 1,
-            "XL": 0
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem6-blanca-1.webp"
@@ -356,8 +399,11 @@
         {
           "color": "Negra",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem6-negra-1.webp"
@@ -369,12 +415,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 0
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -401,8 +453,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem7-blanca-1.webp"
@@ -411,8 +466,11 @@
         {
           "color": "Negra",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem7-negra-1.webp"
@@ -424,12 +482,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 0,
-        "XL": 0
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -511,8 +575,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem9-blanca-1.webp"
@@ -522,7 +589,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem9-negra-1.webp"
@@ -534,12 +604,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -566,8 +642,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem10-blanca-1.webp"
@@ -577,7 +656,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem10-negra-1.webp"
@@ -589,12 +671,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -621,8 +709,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem11-blanca-1.webp"
@@ -632,7 +723,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem11-negra-1.webp"
@@ -644,12 +738,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -676,8 +776,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem12-blanca-1.webp"
@@ -687,7 +790,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem12-negra-1.webp"
@@ -699,12 +805,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -731,8 +843,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem13-blanca-1.webp"
@@ -742,7 +857,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem13-negra-1.webp"
@@ -754,12 +872,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -786,8 +910,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem14-blanca-1.webp"
@@ -797,7 +924,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem14-negra-1.webp"
@@ -809,12 +939,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -841,8 +977,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem15-blanca-1.webp"
@@ -852,7 +991,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem15-negra-1.webp"
@@ -864,12 +1006,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -896,8 +1044,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem16-blanca-1.webp"
@@ -907,7 +1058,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem16-negra-1.webp"
@@ -919,12 +1073,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -951,8 +1111,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem17-blanca-1.webp"
@@ -962,7 +1125,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem17-negra-1.webp"
@@ -974,12 +1140,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -1006,8 +1178,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem18-blanca-1.webp"
@@ -1017,7 +1192,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem18-negra-1.webp"
@@ -1029,12 +1207,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -1061,8 +1245,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem19-blanca-1.webp"
@@ -1072,7 +1259,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem19-negra-1.webp"
@@ -1084,12 +1274,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -1116,8 +1312,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem20-blanca-1.webp"
@@ -1127,7 +1326,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem20-negra-1.webp"
@@ -1139,12 +1341,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -1171,8 +1379,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem21-blanca-1.webp"
@@ -1181,8 +1392,11 @@
         {
           "color": "Negra",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem21-negra-1.webp"
@@ -1194,12 +1408,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 0,
-        "XL": 0
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -1226,8 +1446,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem22-blanca-1.webp"
@@ -1237,7 +1460,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem22-negro-1.webp"
@@ -1249,12 +1475,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -1281,8 +1513,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem23-blanca-1.webp"
@@ -1292,7 +1527,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem23-negra-1.webp"
@@ -1304,12 +1542,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
