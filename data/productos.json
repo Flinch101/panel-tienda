@@ -1290,6 +1290,318 @@
         "L": 1,
         "XL": 1
       }
+    },
+    {
+      "id": "rem24",
+      "nombre": "REMERA 23 SEEK",
+      "subtitulo": "",
+      "descripcionCorta": "🇮🇹 ¡Comprá en ITALIA INDUMENTARIA con confianza!  En ITALIA INDUMENTARIA trabajamos para ofrecerte prendas con estilo, comodidad y una excelente relación entre calidad y precio. Seleccionamos nuestra indumentaria pensando en quienes buscan vestirse bien y conseguir productos que valgan la pena.  👕 Calidad y comodidad en cada prenda  Nuestras remeras están confeccionadas en algodón peinado 24.1, una tela elegida por su suavidad, comodidad y buena terminación.  ¿Qué las hace especiales? - Algodón peinado 24.1: una tela suave al tacto, cómoda y agradable para el uso diario. - Buena calidad: prendas con una terminación cuidada y una textura confortable. - Resistencia: con los cuidados adecuados, la tela ayuda a conservar su forma y apariencia. - Comodidad y versatilidad: ideales para combinar con distintos estilos y usar en cualquier ocasión.  📌 Cuidado de las prendas: para ayudar a conservar el talle, la forma y el color, recomendamos lavar con agua fría o a baja temperatura, evitar el calor excesivo y seguir las indicaciones de lavado de la etiqueta.  💵 ¡Pagá al recibir tu pedido!  Queremos que tu compra sea sencilla y cómoda. Podés abonar al momento de recibir tu pedido, según la modalidad de entrega acordada.  🚚 Envíos y entregas  Contamos con distintas opciones para que recibas tu compra: - Vía Cargo: para realizar envíos a diferentes destinos. - Motomensajería: para coordinar entregas según la zona y la disponibilidad. - Puntos de encuentro en Zona Oeste: coordinamos un lugar de entrega para que puedas retirar tu pedido personalmente.  Consultanos por los costos, los tiempos estimados y las opciones disponibles para tu ubicación.  📦 Antes de realizar tu compra  Te recomendamos consultar previamente los talles, colores, modelos y disponibilidad de las prendas para elegir la opción que mejor se adapte a vos.  Por el momento, no ofrecemos devoluciones por cambio de opinión ni una garantía comercial adicional. Esto no limita los derechos que te correspondan por ley en casos como productos defectuosos o compras a distancia.  🇮🇹 ITALIA INDUMENTARIA  Prendas para tu día a día, comodidad y estilo a un precio accesible.  ¡Gracias por confiar en nosotros y elegir ITALIA INDUMENTARIA!",
+      "descripcion": "",
+      "categoria": "remeras",
+      "subcategoria": "",
+      "marca": "JORDAN",
+      "modelo": "Clasica",
+      "genero": "unisex",
+      "estado": "Borrador",
+      "fechaPublicacion": "",
+      "precio": 15000,
+      "cuotas": {
+        "tiene": false,
+        "cantidad": 0,
+        "detalle": ""
+      },
+      "fotos": [],
+      "variantes": [
+        {
+          "color": "Blanca",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem24-blanca-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem24-roja-1.webp",
+            "rem24-roja-2.webp"
+          ]
+        },
+        {
+          "color": "Negra",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem24-negra-1.webp"
+          ]
+        }
+      ],
+      "colores": [
+        "Blanca",
+        "Roja",
+        "Negra"
+      ],
+      "talles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": {
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
+      }
+    },
+    {
+      "id": "rem25",
+      "nombre": "REMERA PUMA",
+      "subtitulo": "",
+      "descripcionCorta": "🇮🇹 ¡Comprá en ITALIA INDUMENTARIA con confianza!  En ITALIA INDUMENTARIA trabajamos para ofrecerte prendas con estilo, comodidad y una excelente relación entre calidad y precio. Seleccionamos nuestra indumentaria pensando en quienes buscan vestirse bien y conseguir productos que valgan la pena.  👕 Calidad y comodidad en cada prenda  Nuestras remeras están confeccionadas en algodón peinado 24.1, una tela elegida por su suavidad, comodidad y buena terminación.  ¿Qué las hace especiales? - Algodón peinado 24.1: una tela suave al tacto, cómoda y agradable para el uso diario. - Buena calidad: prendas con una terminación cuidada y una textura confortable. - Resistencia: con los cuidados adecuados, la tela ayuda a conservar su forma y apariencia. - Comodidad y versatilidad: ideales para combinar con distintos estilos y usar en cualquier ocasión.  📌 Cuidado de las prendas: para ayudar a conservar el talle, la forma y el color, recomendamos lavar con agua fría o a baja temperatura, evitar el calor excesivo y seguir las indicaciones de lavado de la etiqueta.  💵 ¡Pagá al recibir tu pedido!  Queremos que tu compra sea sencilla y cómoda. Podés abonar al momento de recibir tu pedido, según la modalidad de entrega acordada.  🚚 Envíos y entregas  Contamos con distintas opciones para que recibas tu compra: - Vía Cargo: para realizar envíos a diferentes destinos. - Motomensajería: para coordinar entregas según la zona y la disponibilidad. - Puntos de encuentro en Zona Oeste: coordinamos un lugar de entrega para que puedas retirar tu pedido personalmente.  Consultanos por los costos, los tiempos estimados y las opciones disponibles para tu ubicación.  📦 Antes de realizar tu compra  Te recomendamos consultar previamente los talles, colores, modelos y disponibilidad de las prendas para elegir la opción que mejor se adapte a vos.  Por el momento, no ofrecemos devoluciones por cambio de opinión ni una garantía comercial adicional. Esto no limita los derechos que te correspondan por ley en casos como productos defectuosos o compras a distancia.  🇮🇹 ITALIA INDUMENTARIA  Prendas para tu día a día, comodidad y estilo a un precio accesible.  ¡Gracias por confiar en nosotros y elegir ITALIA INDUMENTARIA!",
+      "descripcion": "",
+      "categoria": "remeras",
+      "subcategoria": "",
+      "marca": "PUMA",
+      "modelo": "Clasica",
+      "genero": "unisex",
+      "estado": "Borrador",
+      "fechaPublicacion": "",
+      "precio": 15000,
+      "cuotas": {
+        "tiene": false,
+        "cantidad": 0,
+        "detalle": ""
+      },
+      "fotos": [],
+      "variantes": [
+        {
+          "color": "Blanca",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem25-blanca-1.webp"
+          ]
+        },
+        {
+          "color": "Negra",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem25-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem25-roja-1.webp",
+            "rem25-roja-2.webp"
+          ]
+        }
+      ],
+      "colores": [
+        "Blanca",
+        "Negra",
+        "Roja"
+      ],
+      "talles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": {
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
+      }
+    },
+    {
+      "id": "rem26",
+      "nombre": "REMERA BOSS 3D",
+      "subtitulo": "",
+      "descripcionCorta": "🇮🇹 ¡Comprá en ITALIA INDUMENTARIA con confianza!  En ITALIA INDUMENTARIA trabajamos para ofrecerte prendas con estilo, comodidad y una excelente relación entre calidad y precio. Seleccionamos nuestra indumentaria pensando en quienes buscan vestirse bien y conseguir productos que valgan la pena.  👕 Calidad y comodidad en cada prenda  Nuestras remeras están confeccionadas en algodón peinado 24.1, una tela elegida por su suavidad, comodidad y buena terminación.  ¿Qué las hace especiales? - Algodón peinado 24.1: una tela suave al tacto, cómoda y agradable para el uso diario. - Buena calidad: prendas con una terminación cuidada y una textura confortable. - Resistencia: con los cuidados adecuados, la tela ayuda a conservar su forma y apariencia. - Comodidad y versatilidad: ideales para combinar con distintos estilos y usar en cualquier ocasión.  📌 Cuidado de las prendas: para ayudar a conservar el talle, la forma y el color, recomendamos lavar con agua fría o a baja temperatura, evitar el calor excesivo y seguir las indicaciones de lavado de la etiqueta.  💵 ¡Pagá al recibir tu pedido!  Queremos que tu compra sea sencilla y cómoda. Podés abonar al momento de recibir tu pedido, según la modalidad de entrega acordada.  🚚 Envíos y entregas  Contamos con distintas opciones para que recibas tu compra: - Vía Cargo: para realizar envíos a diferentes destinos. - Motomensajería: para coordinar entregas según la zona y la disponibilidad. - Puntos de encuentro en Zona Oeste: coordinamos un lugar de entrega para que puedas retirar tu pedido personalmente.  Consultanos por los costos, los tiempos estimados y las opciones disponibles para tu ubicación.  📦 Antes de realizar tu compra  Te recomendamos consultar previamente los talles, colores, modelos y disponibilidad de las prendas para elegir la opción que mejor se adapte a vos.  Por el momento, no ofrecemos devoluciones por cambio de opinión ni una garantía comercial adicional. Esto no limita los derechos que te correspondan por ley en casos como productos defectuosos o compras a distancia.  🇮🇹 ITALIA INDUMENTARIA  Prendas para tu día a día, comodidad y estilo a un precio accesible.  ¡Gracias por confiar en nosotros y elegir ITALIA INDUMENTARIA!",
+      "descripcion": "",
+      "categoria": "remeras",
+      "subcategoria": "",
+      "marca": "HUGO BOSS",
+      "modelo": "Clasica",
+      "genero": "unisex",
+      "estado": "Borrador",
+      "fechaPublicacion": "",
+      "precio": 15000,
+      "cuotas": {
+        "tiene": false,
+        "cantidad": 0,
+        "detalle": ""
+      },
+      "fotos": [],
+      "variantes": [
+        {
+          "color": "Negra",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem26-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Blanca",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem26-blanca-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem26-roja-1.webp"
+          ]
+        }
+      ],
+      "colores": [
+        "Negra",
+        "Blanca",
+        "Roja"
+      ],
+      "talles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": {
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
+      }
+    },
+    {
+      "id": "rem27",
+      "nombre": "REMERA HUGO BOSS TACHADA",
+      "subtitulo": "",
+      "descripcionCorta": "🇮🇹 ¡Comprá en ITALIA INDUMENTARIA con confianza!  En ITALIA INDUMENTARIA trabajamos para ofrecerte prendas con estilo, comodidad y una excelente relación entre calidad y precio. Seleccionamos nuestra indumentaria pensando en quienes buscan vestirse bien y conseguir productos que valgan la pena.  👕 Calidad y comodidad en cada prenda  Nuestras remeras están confeccionadas en algodón peinado 24.1, una tela elegida por su suavidad, comodidad y buena terminación.  ¿Qué las hace especiales? - Algodón peinado 24.1: una tela suave al tacto, cómoda y agradable para el uso diario. - Buena calidad: prendas con una terminación cuidada y una textura confortable. - Resistencia: con los cuidados adecuados, la tela ayuda a conservar su forma y apariencia. - Comodidad y versatilidad: ideales para combinar con distintos estilos y usar en cualquier ocasión.  📌 Cuidado de las prendas: para ayudar a conservar el talle, la forma y el color, recomendamos lavar con agua fría o a baja temperatura, evitar el calor excesivo y seguir las indicaciones de lavado de la etiqueta.  💵 ¡Pagá al recibir tu pedido!  Queremos que tu compra sea sencilla y cómoda. Podés abonar al momento de recibir tu pedido, según la modalidad de entrega acordada.  🚚 Envíos y entregas  Contamos con distintas opciones para que recibas tu compra: - Vía Cargo: para realizar envíos a diferentes destinos. - Motomensajería: para coordinar entregas según la zona y la disponibilidad. - Puntos de encuentro en Zona Oeste: coordinamos un lugar de entrega para que puedas retirar tu pedido personalmente.  Consultanos por los costos, los tiempos estimados y las opciones disponibles para tu ubicación.  📦 Antes de realizar tu compra  Te recomendamos consultar previamente los talles, colores, modelos y disponibilidad de las prendas para elegir la opción que mejor se adapte a vos.  Por el momento, no ofrecemos devoluciones por cambio de opinión ni una garantía comercial adicional. Esto no limita los derechos que te correspondan por ley en casos como productos defectuosos o compras a distancia.  🇮🇹 ITALIA INDUMENTARIA  Prendas para tu día a día, comodidad y estilo a un precio accesible.  ¡Gracias por confiar en nosotros y elegir ITALIA INDUMENTARIA!",
+      "descripcion": "",
+      "categoria": "remeras",
+      "subcategoria": "",
+      "marca": "HUGO BOSS",
+      "modelo": "Clasica",
+      "genero": "unisex",
+      "estado": "Borrador",
+      "fechaPublicacion": "",
+      "precio": 15000,
+      "cuotas": {
+        "tiene": false,
+        "cantidad": 0,
+        "detalle": ""
+      },
+      "fotos": [],
+      "variantes": [
+        {
+          "color": "Negra",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem27-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem27-roja-1.webp"
+          ]
+        }
+      ],
+      "colores": [
+        "Negra",
+        "Roja"
+      ],
+      "talles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": {
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
+      }
     }
   ],
   "shorts": [],
