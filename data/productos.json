@@ -12,7 +12,7 @@
       "marca": "NIKE JORDAN",
       "modelo": "Clásica",
       "genero": "unisex",
-      "estado": "Oculto",
+      "estado": "Publicado",
       "fechaPublicacion": "",
       "precio": 15000,
       "cuotas": {
@@ -440,7 +440,7 @@
       "marca": "NIKE JORDAN",
       "modelo": "Clásica",
       "genero": "unisex",
-      "estado": "Oculto",
+      "estado": "Publicado",
       "fechaPublicacion": "",
       "precio": 15000,
       "cuotas": {
@@ -763,7 +763,7 @@
       "marca": "CALVIN KLEIN",
       "modelo": "Clásica",
       "genero": "unisex",
-      "estado": "Oculto",
+      "estado": "Publicado",
       "fechaPublicacion": "",
       "precio": 15000,
       "cuotas": {
@@ -1366,7 +1366,7 @@
       "marca": "NIKE JORDAN",
       "modelo": "Clásica",
       "genero": "unisex",
-      "estado": "Oculto",
+      "estado": "Publicado",
       "fechaPublicacion": "",
       "precio": 15000,
       "cuotas": {
