@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <!-- Página privada: no indexar, no seguir enlaces, no guardar copia -->
+    <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+    <meta name="googlebot" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+    <meta name="referrer" content="no-referrer">
+    <title>Inventario</title>
+    <link rel="icon" type="image/png" href="../logo.png">
+    <script src="../assets/theme.js"></script>
+    <link rel="stylesheet" href="../assets/base.css">
+    <style>
+        .priv { justify-self: end; display: flex; align-items: center; gap: 12px; font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--mut) }
+        main { padding-top: 12px }
+        h2.sec { font-size: 1.15rem; margin: 26px 0 4px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px }
+        h2.sec small { font-size: .8rem; font-weight: 400; color: var(--mut) }
+        .nota { color: var(--mut); font-size: .85rem; margin-bottom: 12px }
+        #msg { min-height: 1.4em; font-size: .85rem; color: var(--mut); margin: 8px 0 0 }
+        #msg.err { color: var(--err); font-weight: 500 }
+
+        /* barra fija: pestañas + estado + publicar */
+        .bar { position: sticky; top: 0; z-index: 6; background: var(--bg); border-bottom: 1px solid var(--fg); margin: 0 -16px; padding: 0 16px 10px }
+        .tabs { display: flex; gap: 0; margin-bottom: 8px }
+        .tabs button { flex: 1; max-width: 220px; font: inherit; font-weight: 600; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; padding: 12px 10px; border: 0; border-bottom: 3px solid transparent; background: 0; color: var(--mut); cursor: pointer }
+        .tabs button[aria-selected=true] { color: var(--fg); border-bottom-color: var(--fg) }
+        .est { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; font-size: .82rem }
+        .est .st { flex: 1 1 260px; color: var(--mut) }
+        .est .st b { color: var(--fg) }
+        .est .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; background: var(--mut2) }
+        .est .dot.ok { background: #2e9e5b } .est .dot.sucio { background: #e0a100 } .est .dot.off { background: var(--mut2) }
+        .bt, .bt2 { font: inherit; font-size: .82rem; padding: 8px 12px; border: 1px solid var(--fg); background: var(--bg); color: var(--fg); cursor: pointer }
+        .bt { background: var(--btn); color: var(--btn-fg) }
+        .bt:disabled { opacity: .35; cursor: not-allowed } .bt2:hover { background: var(--soft) }
+        details.cn { margin: 10px 0 0; font-size: .85rem }
+        details.cn summary { cursor: pointer; color: var(--mut) }
+        details.cn form { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 8px }
+        details.cn label { display: block; font-size: .75rem; color: var(--mut) }
+        details.cn input { width: 100%; font: inherit; font-size: .85rem; padding: 7px 8px; border: 1px solid var(--fg); background: var(--bg); color: var(--fg) }
+
+        .pn[hidden] { display: none }
+        .gr { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px }
+        .cd { border: 1px solid var(--line); padding: 12px 14px }
+        .cd h3 { font-size: .95rem; font-weight: 600; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 8px; text-transform: capitalize }
+        .cd h3 small { font-weight: 400; color: var(--mut); font-size: .78rem; text-transform: none; white-space: nowrap }
+        .cd .col { display: flex; align-items: center; gap: 8px; margin-top: 8px }
+        .cd .col > span { flex: 0 0 62px; font-size: .8rem; display: flex; align-items: center; gap: 5px; text-transform: capitalize }
+        .sz { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; flex: 1 }
+        .sz label { display: block; font-size: .68rem; color: var(--mut); text-align: center; letter-spacing: .04em }
+        .sz input { width: 100%; font: inherit; font-size: .9rem; text-align: center; padding: 7px 0; border: 1px solid var(--line2); background: var(--bg); color: var(--fg); -moz-appearance: textfield }
+        .sz input:focus, .ct input:focus { outline: 2px solid #1a73e8; outline-offset: 1px }
+        .sz input.v { border-color: var(--fg); font-weight: 600 }
+        .big .cd { padding: 16px }
+        .big .cd h3 { font-size: 1.05rem; margin-bottom: 10px }
+        i.pt { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--line2); display: inline-block }
+        .c1 { background: #111 } .c2 { background: #fff } .c3 { background: #d32030 }
+
+        .tb { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 }
+        .tb input, .tb select { font: inherit; font-size: .85rem; padding: 8px 10px; border: 1px solid var(--fg); background: var(--bg); color: var(--fg) }
+        .tb input[type=search] { flex: 1 1 220px; min-width: 0 }
+        .rs { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0 }
+        .rs div { border: 1px solid var(--line); padding: 8px 14px; min-width: 120px }
+        .rs b { display: block; font-size: 1.4rem; font-weight: 600; line-height: 1.2 }
+        .rs span { font-size: .75rem; color: var(--mut); text-transform: uppercase; letter-spacing: .05em }
+
+        .tw { overflow-x: auto }
+        table { width: 100%; border-collapse: collapse; font-size: .9rem }
+        th { text-align: left; font-weight: 600; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--mut); padding: 8px 10px; border-bottom: 1px solid var(--fg); white-space: nowrap }
+        td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: middle }
+        tr.sin td:not(.ct) { opacity: .6 }
+        .im button { padding: 0; border: 0; background: #8a8a8a; width: 56px; height: 56px; cursor: zoom-in; display: block }
+        .im img { width: 100%; height: 100%; object-fit: contain; display: block }
+        .nm b { font-weight: 600; text-transform: capitalize }
+        .nm small { display: block; color: var(--mut); font-size: .75rem }
+        .badge { display: inline-block; font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; padding: 1px 7px; border: 1px solid var(--fg); margin-left: 6px; vertical-align: middle }
+        tr.sin .badge { border-style: dashed; color: var(--mut); border-color: var(--line2) }
+        .ch { display: inline-flex; align-items: center; gap: 5px; margin: 2px 8px 2px 0; font-size: .82rem; text-transform: capitalize; white-space: nowrap }
+        .ar { color: var(--mut); font-size: .75rem; word-break: break-all; max-width: 220px }
+        .ct { white-space: nowrap; text-align: right }
+        .ct button, .ct input { font: inherit; border: 1px solid var(--fg); background: var(--bg); color: var(--fg); height: 38px }
+        .ct button { width: 38px; cursor: pointer; font-size: 1.1rem; padding: 0 }
+        .ct button:hover { background: var(--btn); color: var(--btn-fg) }
+        .ct input { width: 64px; text-align: center; border-left: 0; border-right: 0; -moz-appearance: textfield }
+        .ct input::-webkit-outer-spin-button, .ct input::-webkit-inner-spin-button, .sz input::-webkit-outer-spin-button, .sz input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0 }
+        .ct.solo { text-align: left }
+        .ct.solo input { width: 90px; font-size: 1.1rem }
+        .nada { padding: 24px 0; color: var(--mut) }
+        .pie { font-size: .8rem; color: var(--mut); margin-top: 10px }
+        .pie code { background: var(--soft); padding: 1px 5px }
+        #zm { border: 1px solid var(--fg); background: #8a8a8a; padding: 10px; max-width: 92vw }
+        #zm::backdrop { background: #000a }
+        #zm img { display: block; max-width: min(520px, 84vw); max-height: 80vh }
+        #zm p { color: #fff; font-size: .8rem; margin-top: 6px; text-align: center }
+
+        @media(max-width:760px) {
+            .bar { position: static }
+            .tabs button { padding: 10px 4px; font-size: .75rem }
+            .tw thead { display: none }
+            .tw table, .tw tbody { display: block }
+            .tw tr { display: grid; grid-template-columns: 64px 1fr auto; grid-template-areas: "im nm ct" "im sv ct" "im ub ct"; column-gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line) }
+            .tw td { border: 0; padding: 1px 0 }
+            td.im { grid-area: im } td.nm { grid-area: nm } td.sv { grid-area: sv } td.ub { grid-area: ub; font-size: .8rem; color: var(--mut) } td.ct { grid-area: ct } td.ar { display: none }
+            .gr { grid-template-columns: 1fr }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="top ptop">
+            <span></span>
+            <a href="../"><img src="../logo.png" alt="Logo"></a>
+            <span class="priv">Uso interno <span data-theme-slot></span></span>
+        </div>
+        <nav><a href="./">Personalizador de remeras</a><span>Inventario</span></nav>
+    </header>
+    <main>
+        <div class="bar">
+            <div class="tabs" role="tablist" id="tabs">
+                <button type="button" role="tab" data-t="remera" aria-selected="true">Remera</button>
+                <button type="button" role="tab" data-t="etiqueta" aria-selected="false">Etiqueta</button>
+                <button type="button" role="tab" data-t="empaque" aria-selected="false">Empaque</button>
+            </div>
+            <div class="est">
+                <span class="st" id="st"></span>
+                <button type="button" class="bt" id="pub" disabled>Publicar cambios (commit)</button>
+                <button type="button" class="bt2" id="desc" hidden>Descartar cambios</button>
+                <button type="button" class="bt2" id="rec">Recargar</button>
+                <button type="button" class="bt2" id="csv">Descargar CSV</button>
+            </div>
+            <details class="cn" id="cn">
+                <summary>Conexión con GitHub</summary>
+                <form id="cf" autocomplete="off">
+                    <label>Usuario<input name="owner" placeholder="Flinch101"></label>
+                    <label>Repositorio<input name="repo" placeholder="panel-tienda"></label>
+                    <label>Rama<input name="branch" placeholder="main"></label>
+                    <label>Token<input name="token" type="password" placeholder="ghp_… (el mismo del panel admin)"></label>
+                    <button type="submit" class="bt" style="align-self:end">Guardar y conectar</button>
+                </form>
+            </details>
+            <p id="msg" role="status" aria-live="polite"></p>
+        </div>
+
+        <!-- ===== REMERA ===== -->
+        <section class="pn" id="p-remera">
+            <h2 class="sec">Estampados <small id="t-est"></small></h2>
+            <p class="nota">Lista automática de <code>estampados/</code>. Poné cuántos tenés impresos de cada uno (0 = no tenés).</p>
+            <div class="rs" id="rs"></div>
+            <div class="tb">
+                <input type="search" id="q" placeholder="Buscar por nombre, número o archivo…" aria-label="Buscar">
+                <select id="fr" aria-label="Para qué remera sirve"><option value="">Todas las remeras</option><option value="1">Sirve para negra</option><option value="2">Sirve para blanca</option><option value="3">Sirve para roja</option></select>
+                <select id="ft" aria-label="Ubicación"><option value="">Todas las ubicaciones</option><option value="1">Chico al centro</option><option value="2">Frente completo</option></select>
+                <select id="fe" aria-label="Estado"><option value="">Con y sin stock</option><option value="si">Solo los que tengo</option><option value="no">Solo los que me faltan</option></select>
+                <select id="or" aria-label="Orden"><option value="id">Orden: número</option><option value="nombre">Orden: nombre</option><option value="mas">Orden: más cantidad</option><option value="menos">Orden: menos cantidad</option></select>
+            </div>
+            <div class="tw">
+                <table>
+                    <thead><tr><th>Foto</th><th>Estampado</th><th>Sirve para remera</th><th>Ubicación</th><th>Archivo</th><th style="text-align:right">Cantidad impresa</th></tr></thead>
+                    <tbody id="tb"></tbody>
+                </table>
+            </div>
+            <p class="pie" id="pie"></p>
+
+            <h2 class="sec">Remeras físicas <small id="t-rem"></small></h2>
+            <p class="nota">Remeras lisas que tenés, por color y talle.</p>
+            <div class="gr big" id="g-rem"></div>
+        </section>
+
+        <!-- ===== ETIQUETA ===== -->
+        <section class="pn" id="p-etiqueta" hidden>
+            <h2 class="sec">Etiquetas de cuello <small id="t-cue"></small></h2>
+            <p class="nota">Por marca, para qué color de remera es y en qué talle.</p>
+            <div class="gr" id="g-cue"></div>
+
+            <h2 class="sec">Etiquetas de cartón <small id="t-car"></small></h2>
+            <p class="nota">Solo por marca.</p>
+            <div class="gr" id="g-car"></div>
+
+            <h2 class="sec">Tag pin</h2>
+            <div class="gr big" id="g-pin"></div>
+        </section>
+
+        <!-- ===== EMPAQUE ===== -->
+        <section class="pn" id="p-empaque" hidden>
+            <h2 class="sec">Empaque</h2>
+            <div class="gr big" id="g-emp"></div>
+        </section>
+    </main>
+    <dialog id="zm"><img id="zi" alt=""><p id="zt"></p></dialog>
+    <script>
+        (() => {
+            const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+            /* ---------- qué se inventaría (editá acá si cambia) ---------- */
+            const TALLES = ["S", "M", "L", "XL", "XXL"];
+            const REM = ["negra", "blanca", "roja"];                       // colores de remera física
+            const ETI_COL = ["negra", "blanca"];                           // etiquetas de cuello: para qué color de remera (agregá "roja" si hace falta)
+            const MARCAS = [...["jordan", "adidas", "nike", "tommy hilfiger", "lacoste", "puma", "amiri", "corteiz", "essentials", "calvin klein", "hugo boss", "diesel", "armani", "guess"].sort((a, b) => a.localeCompare(b, "es")), "varios"];
+            const EMP = [["bolsas", "Bolsas"], ["folios", "Folios"], ["tarjetas", "Tarjetas"]];
+            const NOM = { 1: "negra", 2: "blanca", 3: "roja" }, TIPO = { 1: "Chico al centro", 2: "Frente completo" }, CC = { negra: 1, blanca: 2, roja: 3 };
+            const EXT = /\.(png|webp|jpe?g)$/i, base = f => f.replace(/\.[^.]+$/, "");
+            const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+            const url = (...p) => p.map(encodeURIComponent).join("/");
+            const limpio = n => n.replace(/-+/g, " ").trim();
+            const marca = m => m === "varios" ? "Varios" : m.replace(/\b\w/g, c => c.toUpperCase());
+            const num = v => Math.min(99999, Math.max(0, Math.floor(+v) || 0));
+
+            /* ---------- datos ---------- */
+            let D = vacio(), baseStr = "", sha = "", actualizado = "", cfg = {}, rows = [], delista = [], ignorados = [], conectado = false, cargando = false;
+            try { cfg = JSON.parse(localStorage.getItem("adm")) || {} } catch (e) { }
+            function vacio() { return { estampados: {}, remeras: {}, cuello: {}, carton: {}, tagPin: 0, empaque: {} } }
+            function suma(o) { return typeof o === "number" ? o : o && typeof o === "object" ? Object.values(o).reduce((a, v) => a + suma(v), 0) : 0 }
+            function limpiar(o) { if (typeof o === "number") return num(o) || undefined; if (!o || typeof o !== "object") return undefined; const r = {}; Object.keys(o).sort().forEach(k => { const v = limpiar(o[k]); if (v !== undefined) r[k] = v }); return Object.keys(r).length ? r : undefined }
+            function normal(j) { j = j || {}; const d = vacio(); for (const k of ["estampados", "remeras", "cuello", "carton", "empaque"]) d[k] = limpiar(j[k]) || {}; d.tagPin = num(j.tagPin); return d }
+            const ser = d => JSON.stringify(normal(d));
+            const hoja = d => { const m = new Map(), f = (o, p) => { if (typeof o === "number") m.set(p, o); else if (o && typeof o === "object") for (const k in o) f(o[k], p ? p + "|" + k : k) }; f(normal(d), ""); return m };
+            const sucio = () => ser(D) !== baseStr;
+            function cambios() { const a = hoja(JSON.parse(baseStr || ser(vacio()))), b = hoja(D); let n = 0; new Set([...a.keys(), ...b.keys()]).forEach(k => { if ((a.get(k) || 0) !== (b.get(k) || 0)) n++ }); return n }
+            const parte = p => p.split("|");
+            function get(p) { let o = D; for (const k of parte(p)) { o = o && o[k]; if (o === undefined) return 0 } return typeof o === "number" ? o : 0 }
+            function set(p, n) {
+                const ks = parte(p), pila = []; let o = D;
+                for (let i = 0; i < ks.length - 1; i++) { if (!o[ks[i]] || typeof o[ks[i]] !== "object") { if (!n) return; o[ks[i]] = {} } pila.push([o, ks[i]]); o = o[ks[i]] }
+                const u = ks[ks.length - 1]; n ? o[u] = n : delete o[u];
+                for (let i = pila.length - 1; i >= 0; i--) { const [pa, k] = pila[i]; if (Object.keys(pa[k]).length) break; delete pa[k] }
+            }
+            const msg = (t, err) => { $("#msg").textContent = t || ""; $("#msg").className = err ? "err" : "" };
+
+            /* ---------- GitHub ---------- */
+            const dir = () => (cfg.path || "data/productos.json").replace(/[^/]*$/, "") + "inventario.json";
+            const owner = () => cfg.owner || "Flinch101", repo = () => cfg.repo || "panel-tienda", rama = () => cfg.branch || "main";
+            const api = () => `https://api.github.com/repos/${owner()}/${repo()}/contents/${dir()}`;
+            const H = () => ({ Authorization: "Bearer " + cfg.token, Accept: "application/vnd.github+json" });
+            const b64 = s => btoa(unescape(encodeURIComponent(s))), deb64 = s => decodeURIComponent(escape(atob(s.replace(/\s/g, ""))));
+            async function leer() {                           // devuelve { data|null, sha, via }
+                if (cfg.token) {
+                    try {
+                        const r = await fetch(api() + "?ref=" + encodeURIComponent(rama()) + "&t=" + Date.now(), { headers: H(), cache: "no-store" });
+                        if (r.status === 404) return { data: null, sha: "", via: "github", nuevo: true };
+                        if (r.status === 401 || r.status === 403) { msg("GitHub no aceptó el token (error " + r.status + "). Revisalo en “Conexión con GitHub”.", 1) }
+                        else if (r.ok) { const j = await r.json(); return { data: JSON.parse(deb64(j.content)), sha: j.sha, via: "github" } }
+                    } catch (e) { }
+                }
+                for (const u of [`https://raw.githubusercontent.com/${owner()}/${repo()}/${rama()}/${dir()}?t=${Date.now()}`, "../" + dir() + "?t=" + Date.now()]) {
+                    try { const r = await fetch(u, { cache: "no-store" }); if (r.ok) return { data: await r.json(), sha: "", via: "lectura" } } catch (e) { }
+                }
+                return { data: null, sha: "", via: "nada" };
+            }
+            const borr = () => { try { return JSON.parse(localStorage.getItem("inv-borrador")) } catch (e) { return null } };
+            const guardarBorrador = () => { try { sucio() ? localStorage.setItem("inv-borrador", JSON.stringify({ base: sha, data: D })) : localStorage.removeItem("inv-borrador") } catch (e) { } };
+
+            async function cargar(descartar) {
+                cargando = true; msg("Leyendo inventario…");
+                const r = await leer(); sha = r.sha; conectado = r.via === "github";
+                const remoto = normal(r.data); actualizado = (r.data && r.data.actualizado) || ""; baseStr = ser(remoto);
+                D = remoto;
+                const b = descartar ? null : borr();
+                if (b && b.data) {
+                    if (r.via !== "github" || b.base === sha) D = normal(b.data);                      // sin conexión, o GitHub no cambió: seguimos con lo local
+                    else if (!confirm("El inventario en GitHub cambió desde otro dispositivo después de tus últimos cambios sin publicar.\n\nAceptar = usar lo de GitHub (se pierden tus cambios locales).\nCancelar = mantener tus cambios locales (al publicar pisan lo de GitHub).")) D = normal(b.data);
+                }
+                if (!descartar) {                           // migración: cantidades de estampados guardadas por la versión anterior de esta página
+                    try { const v = JSON.parse(localStorage.getItem("inventario-estampados") || "{}"); if (v && Object.keys(v).length && !Object.keys(D.estampados).length) { D.estampados = limpiar(v) || {}; msg("Pasé a este inventario las cantidades de estampados que tenías guardadas. Publicá para subirlas a GitHub."); } } catch (e) { }
+                }
+                cargando = false; guardarBorrador(); completar(); pintarTodo();
+                if (r.via === "nada" && !cfg.token) msg("Todavía no hay inventario publicado. Conectá GitHub para guardarlo y verlo desde cualquier lugar.");
+                else if (r.nuevo) msg("El archivo " + dir() + " todavía no existe en GitHub: se crea la primera vez que publiques.");
+                else if (!$("#msg").className && !$("#msg").textContent.startsWith("Pasé")) msg("");
+                estado();
+            }
+            async function publicar() {
+                if (!cfg.token || !sucio()) return; const n = cambios();
+                $("#pub").disabled = true; msg("Publicando…");
+                const salida = { version: 1, actualizado: new Date().toISOString(), ...normal(D) };
+                try {
+                    const body = { message: `Inventario: ${n} cambio${n === 1 ? "" : "s"} (${new Date().toISOString().slice(0, 10)})`, content: b64(JSON.stringify(salida, null, 1) + "\n"), branch: rama() };
+                    if (sha) body.sha = sha;
+                    const r = await fetch(api(), { method: "PUT", headers: H(), body: JSON.stringify(body) });
+                    if (!r.ok) throw r.status;
+                    sha = (await r.json()).content.sha; baseStr = ser(D); actualizado = salida.actualizado; guardarBorrador(); msg("Listo: inventario publicado en GitHub."); estado();
+                } catch (e) {
+                    msg(e === 409 || e === 422 ? "No se pudo publicar: el inventario cambió en GitHub desde que lo abriste (lo editaste desde otro lado). Tocá “Recargar” y volvé a cargar tus cambios." : e === 401 || e === 403 ? "GitHub rechazó el token (error " + e + "). Revisá que tenga permiso de escritura sobre el repositorio." : e === 404 ? "No encontré el repositorio o la rama. Revisá usuario, repositorio y rama en “Conexión con GitHub”." : "No se pudo publicar (" + e + "). Probá de nuevo.", 1); estado();
+                }
+            }
+            function estado() {
+                const n = sucio() ? cambios() : 0, f = actualizado ? new Date(actualizado).toLocaleString("es-AR", { dateStyle: "short", timeStyle: "short" }) : "";
+                const [c, t] = !cfg.token ? ["off", `<b>Sin conectar.</b> ${n ? n + " cambio(s) guardados solo en este navegador." : "Solo lectura de lo último publicado."} Conectá GitHub para publicar.`] : n ? ["sucio", `<b>${n} cambio${n === 1 ? "" : "s"} sin publicar.</b>`] : ["ok", `<b>Todo publicado</b>${f ? " · última vez " + f : ""}`];
+                $("#st").innerHTML = `<span class="dot ${c}"></span>${t}`; $("#pub").disabled = !(cfg.token && n); $("#desc").hidden = !n;
+                $("#cn").open = $("#cn").open || !cfg.token;
+            }
+            window.addEventListener("beforeunload", e => { if (sucio()) { e.preventDefault(); e.returnValue = "" } });
+
+            /* ---------- pestañas ---------- */
+            function tab(t) { if (!["remera", "etiqueta", "empaque"].includes(t)) t = "remera"; $$(".pn").forEach(p => p.hidden = p.id !== "p-" + t); $$("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.t === t)); if (location.hash !== "#" + t) history.replaceState(null, "", "#" + t) }
+            $("#tabs").onclick = e => { const b = e.target.closest("button"); if (b) tab(b.dataset.t) };
+            window.addEventListener("hashchange", () => tab(location.hash.slice(1)));
+
+            /* ---------- paneles ---------- */
+            const sz = (p, c) => `<div class="sz">${TALLES.map(t => `<div><label>${t}</label><input type="number" min="0" max="99999" inputmode="numeric" data-p="${esc(p)}|${t}" value="${get(p + "|" + t) || ""}" placeholder="0" aria-label="${esc(c)} talle ${t}" class="${get(p + "|" + t) ? "v" : ""}"></div>`).join("")}</div>`;
+            const cuenta = (p, et) => `<div class="ct solo"><button type="button" data-d="-1" aria-label="Uno menos">−</button><input type="number" min="0" max="99999" inputmode="numeric" data-p="${esc(p)}" value="${get(p)}" aria-label="${esc(et)}"><button type="button" data-d="1" aria-label="Uno más">+</button></div>`;
+            function totales() {
+                const t = (id, v) => { const e = $("#" + id); if (e) e.textContent = "Total: " + v };
+                t("t-est", suma(D.estampados) + " unidades"); t("t-rem", suma(D.remeras)); t("t-cue", suma(D.cuello)); t("t-car", suma(D.carton));
+                REM.forEach(c => { const e = $("#tr-" + c); if (e) e.textContent = suma(D.remeras[c]) });
+                MARCAS.forEach(m => { const e = document.getElementById("tm-" + m.replace(/\W/g, "_")); if (e) e.textContent = suma(D.cuello[m]) });
+            }
+            function paneles() {
+                $("#g-rem").innerHTML = REM.map(c => `<div class="cd"><h3><span style="display:flex;align-items:center;gap:7px"><i class="pt c${CC[c]}"></i>Remera ${c}</span><small>total <b id="tr-${c}">0</b></small></h3>${sz("remeras|" + c, "Remera " + c)}</div>`).join("");
+                $("#g-cue").innerHTML = MARCAS.map(m => `<div class="cd"><h3>${esc(marca(m))}<small>total <b id="tm-${m.replace(/\W/g, "_")}">0</b></small></h3>${ETI_COL.map(c => `<div class="col"><span><i class="pt c${CC[c]}"></i>${c}</span>${sz("cuello|" + m + "|" + c, marca(m) + " para " + c)}</div>`).join("")}</div>`).join("");
+                $("#g-car").innerHTML = MARCAS.map(m => `<div class="cd"><h3>${esc(marca(m))}</h3>${cuenta("carton|" + m, "Etiquetas de cartón " + marca(m))}</div>`).join("");
+                $("#g-pin").innerHTML = `<div class="cd"><h3>Tag pin</h3>${cuenta("tagPin", "Tag pin")}</div>`;
+                $("#g-emp").innerHTML = EMP.map(([k, n]) => `<div class="cd"><h3>${n}</h3>${cuenta("empaque|" + k, n)}</div>`).join("");
+            }
+
+            /* ---------- estampados ---------- */
+            async function indice(d) {
+                try {
+                    const r = await fetch(d + "/", { cache: "no-cache" }); if (!r.ok) return [];
+                    const doc = new DOMParser().parseFromString(await r.text(), "text/html");
+                    return [...doc.querySelectorAll("a")].map(a => a.getAttribute("href") || "").filter(h => h && !/^(\/|https?:|\?|#|\.\.)/.test(h) && !h.endsWith("/")).map(h => decodeURIComponent(h.split("?")[0].split("/").pop()));
+                } catch (e) { return [] }
+            }
+            async function listar() {
+                try { const r = await fetch("lista.json", { cache: "no-cache" }); if (r.ok) { const j = await r.json(); if ((j.estampados || []).length) return j.estampados } } catch (e) { }
+                return indice("estampados");
+            }
+            function armar(archivos) {
+                ignorados = [];
+                delista = [...new Set((archivos || []).filter(f => EXT.test(f)))].flatMap(f => {
+                    const m = base(f).match(/^(\d+)-(\d)-(\d+)-(.+)$/);
+                    if (!m || !/^[123]+$/.test(m[1]) || !TIPO[m[2]]) { ignorados.push(f); return [] }
+                    return [{ k: base(f), f, url: url("estampados", f), cods: [...new Set(m[1].split("").map(Number))].sort(), tipo: +m[2], id: +m[3], nombre: limpio(m[4]) }];
+                });
+                completar();
+            }
+            /* estampados con cantidad cargada que no están en lista.json: se muestran igual (marcados) para que nunca queden ocultos */
+            function completar() {
+                const ya = new Set(delista.map(r => r.k)), extra = [];
+                Object.keys(D.estampados).forEach(k => {
+                    if (ya.has(k)) return; const m = k.match(/^(\d+)-(\d)-(\d+)-(.+)$/); if (!m || !/^[123]+$/.test(m[1]) || !TIPO[m[2]]) return;
+                    extra.push({ k, f: k + ".png", url: url("estampados", k + ".png"), cods: [...new Set(m[1].split("").map(Number))].sort(), tipo: +m[2], id: +m[3], nombre: limpio(m[4]), fuera: true });
+                });
+                rows = [...delista, ...extra];
+            }
+            const cant = r => D.estampados[r.k] || 0;
+            function filtrado() {
+                const q = $("#q").value.trim().toLowerCase(), fr = +$("#fr").value, ft = +$("#ft").value, fe = $("#fe").value, o = $("#or").value;
+                const por = { id: (a, b) => a.id - b.id, nombre: (a, b) => a.nombre.localeCompare(b.nombre, "es", { numeric: true }), mas: (a, b) => cant(b) - cant(a) || a.id - b.id, menos: (a, b) => cant(a) - cant(b) || a.id - b.id };
+                return rows.filter(r => (!q || (r.nombre + " " + r.id + " " + r.f).toLowerCase().includes(q)) && (!fr || r.cods.includes(fr)) && (!ft || r.tipo === ft) && (!fe || (fe === "si") === (cant(r) > 0))).sort(por[o]);
+            }
+            const fila = r => `<tr data-k="${esc(r.k)}" class="${cant(r) ? "" : "sin"}">
+                <td class="im"><button type="button" data-z="${esc(r.k)}" aria-label="Ver ${esc(r.nombre)} en grande"><img src="${esc(r.url)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"></button></td>
+                <td class="nm"><b>${esc(r.nombre)}</b><span class="badge">${cant(r) ? "Impreso" : "Sin imprimir"}</span><small>N.º ${r.id}${r.fuera ? " · <b>falta en lista.json</b>: corré generar-lista.py o actualizá ese archivo" : ""}</small></td>
+                <td class="sv">${r.cods.map(c => `<span class="ch"><i class="pt c${c}"></i>${NOM[c]}</span>`).join("")}</td>
+                <td class="ub">${TIPO[r.tipo]}</td><td class="ar">${esc(r.f)}</td>
+                <td class="ct"><button type="button" data-d="-1" aria-label="Uno menos">−</button><input type="number" min="0" max="99999" inputmode="numeric" data-p="estampados|${esc(r.k)}" value="${cant(r)}" aria-label="Cantidad impresa de ${esc(r.nombre)}"><button type="button" data-d="1" aria-label="Uno más">+</button></td></tr>`;
+            function resumen() {
+                const con = rows.filter(r => cant(r) > 0).length;
+                $("#rs").innerHTML = `<div><b>${rows.length}</b><span>Estampados</span></div><div><b>${con}</b><span>Con stock</span></div><div><b>${rows.length - con}</b><span>Sin imprimir</span></div><div><b>${rows.reduce((a, r) => a + cant(r), 0)}</b><span>Unidades impresas</span></div>`;
+            }
+            function pintarEst() {
+                const l = filtrado();
+                $("#tb").innerHTML = l.length ? l.map(fila).join("") : `<tr><td colspan="6" class="nada">${rows.length ? "Ningún estampado coincide con el filtro." : "No se encontraron estampados."}</td></tr>`;
+                $("#pie").innerHTML = (rows.length ? `Mostrando ${l.length} de ${rows.length}. ` : "") + (rows.some(r => r.fuera) ? `<b>${rows.filter(r => r.fuera).length} estampado(s) tienen cantidad pero no están en <code>lista.json</code></b> (marcados abajo): actualizá ese archivo. ` : "") + (ignorados.length ? `Se ignoraron ${ignorados.length} archivo(s) que no siguen el formato <code>COLORES-TIPO-ID-nombre</code>: ${ignorados.slice(0, 6).map(esc).join(", ")}${ignorados.length > 6 ? "…" : ""}.` : "");
+                resumen();
+            }
+            function pintarTodo() { paneles(); pintarEst(); totales(); estado() }
+
+            /* ---------- edición ---------- */
+            function aplicar(inp, n) {
+                n = num(n); set(inp.dataset.p, n); inp.classList.toggle("v", !!n);
+                const tr = inp.closest("tr"); if (tr && tr.querySelector(".badge")) { tr.classList.toggle("sin", !n); tr.querySelector(".badge").textContent = n ? "Impreso" : "Sin imprimir"; resumen() }
+                totales(); guardarBorrador(); estado();
+            }
+            document.addEventListener("input", e => { if (e.target.matches("input[data-p]")) aplicar(e.target, e.target.value) });
+            document.addEventListener("change", e => { if (e.target.matches(".ct input")) e.target.value = num(e.target.value) });
+            document.addEventListener("click", e => {
+                const b = e.target.closest("button"); if (!b) return;
+                if (b.dataset.d) { const i = b.parentElement.querySelector("input"); i.value = num(+i.value + +b.dataset.d); aplicar(i, i.value) }
+                if (b.dataset.z) { const r = rows.find(x => x.k === b.dataset.z); if (r) { $("#zi").src = r.url; $("#zt").textContent = `N.º ${r.id} · ${r.nombre}`; $("#zm").showModal() } }
+            });
+            $("#zm").addEventListener("click", () => $("#zm").close());
+            ["#q", "#fr", "#ft", "#fe", "#or"].forEach(s => $(s).addEventListener("input", pintarEst));
+            $("#pub").onclick = publicar;
+            $("#desc").onclick = () => { if (confirm("¿Descartar todos los cambios sin publicar?")) cargar(true) };
+            $("#rec").onclick = () => { if (!sucio() || confirm("Recargar trae lo publicado en GitHub. Tus cambios sin publicar se conservan solo si GitHub no cambió. ¿Seguir?")) cargar() };
+
+            /* ---------- conexión ---------- */
+            const F = $("#cf"); ["owner", "repo", "branch", "token"].forEach(k => F[k].value = cfg[k] || (k === "owner" ? "Flinch101" : k === "repo" ? "panel-tienda" : k === "branch" ? "main" : ""));
+            F.onsubmit = e => { e.preventDefault(); cfg = { ...cfg, ...Object.fromEntries(new FormData(F)) }; localStorage.setItem("adm", JSON.stringify(cfg)); $("#cn").open = false; cargar() };
+
+            /* ---------- CSV (todo el inventario) ---------- */
+            $("#csv").onclick = () => {
+                const c = s => `"${String(s).replace(/"/g, '""')}"`, L = [];
+                rows.slice().sort((a, b) => a.id - b.id).forEach(r => L.push(["Remera · Estampado", `N.º ${r.id} ${r.nombre}`, `${r.cods.map(x => NOM[x]).join("/")} · ${TIPO[r.tipo]}`, cant(r)]));
+                REM.forEach(co => TALLES.forEach(t => L.push(["Remera · Física", "Remera " + co, "Talle " + t, get(`remeras|${co}|${t}`)])));
+                MARCAS.forEach(m => ETI_COL.forEach(co => TALLES.forEach(t => L.push(["Etiqueta · Cuello", marca(m), `Para ${co} · talle ${t}`, get(`cuello|${m}|${co}|${t}`)]))));
+                MARCAS.forEach(m => L.push(["Etiqueta · Cartón", marca(m), "", get("carton|" + m)]));
+                L.push(["Etiqueta · Tag pin", "Tag pin", "", get("tagPin")]); EMP.forEach(([k, n]) => L.push(["Empaque", n, "", get("empaque|" + k)]));
+                const t = [["Sección", "Ítem", "Detalle", "Cantidad"].map(c).join(";"), ...L.map(r => r.map(c).join(";"))].join("\r\n");
+                const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + t], { type: "text/csv;charset=utf-8" })); a.download = `inventario-${new Date().toISOString().slice(0, 10)}.csv`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+                msg("Inventario descargado. Se abre con Excel o Google Sheets.");
+            };
+
+            /* ---------- inicio ---------- */
+            (async () => { tab(location.hash.slice(1)); armar(await listar()); await cargar(); if (!rows.length && !ignorados.length) { const m = $("#msg"); if (!m.textContent) msg("No pude leer la lista de estampados (lista.json). Abrí esta página desde tu sitio, no con doble clic en el archivo.", 1) } })();
+        })();
+    </script>
+</body>
+
+</html>
