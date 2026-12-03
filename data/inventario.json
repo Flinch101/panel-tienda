@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-03T22:25:02.101Z",
+ "actualizado": "2026-12-03T22:46:12.637Z",
  "estampados": {
   "1-1-13-diesel-negra": 1,
   "1-1-32-grunge-negra": 1,
@@ -53,7 +53,114 @@
    "L": 2
   }
  },
- "cuello": {},
+ "cuello": {
+  "amiri": {
+   "blanca": {
+    "S": 32
+   },
+   "negra": {
+    "S": 32
+   }
+  },
+  "armani": {
+   "blanca": {
+    "L": 8,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   },
+   "negra": {
+    "L": 8,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   }
+  },
+  "calvin klein": {
+   "blanca": {
+    "L": 8,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   },
+   "negra": {
+    "L": 7,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   }
+  },
+  "diesel": {
+   "blanca": {
+    "L": 7,
+    "M": 8,
+    "S": 8,
+    "XL": 7
+   },
+   "negra": {
+    "L": 8,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   }
+  },
+  "guess": {
+   "blanca": {
+    "L": 8,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   },
+   "negra": {
+    "L": 8,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   }
+  },
+  "hugo boss": {
+   "blanca": {
+    "L": 8,
+    "M": 8,
+    "S": 7,
+    "XL": 8
+   },
+   "negra": {
+    "L": 8,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   }
+  },
+  "jordan": {
+   "blanca": {
+    "L": 11,
+    "M": 7,
+    "S": 8,
+    "XL": 11
+   },
+   "negra": {
+    "L": 11,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   }
+  },
+  "puma": {
+   "blanca": {
+    "L": 8,
+    "M": 8,
+    "S": 8,
+    "XL": 8
+   },
+   "negra": {
+    "L": 8,
+    "M": 7,
+    "S": 8,
+    "XL": 7
+   }
+  }
+ },
  "carton": {
   "armani": 10,
   "calvin klein": 9,
