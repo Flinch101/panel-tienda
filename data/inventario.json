@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-03T22:08:32.000Z",
+ "actualizado": "2026-12-03T22:21:00.040Z",
  "estampados": {
   "1-1-13-diesel-negra": 1,
   "1-1-32-grunge-negra": 1,
@@ -47,5 +47,25 @@
   "23-1-39-puma-blanca": 1,
   "23-1-6-armani-rojoyblanco": 1,
   "23-1-7-bmw-mortorsport-blanca": 1
+ },
+ "remeras": {
+  "negra": {
+   "L": 2
+  }
+ },
+ "cuello": {},
+ "carton": {
+  "armani": 10,
+  "calvin klein": 9,
+  "corteiz": 10,
+  "diesel": 8,
+  "hugo boss": 9,
+  "jordan": 43,
+  "puma": 8
+ },
+ "tagPin": 20,
+ "empaque": {
+  "folios": 85,
+  "tarjetas": 22
  }
 }
