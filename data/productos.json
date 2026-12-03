@@ -12,7 +12,7 @@
       "marca": "NIKE JORDAN",
       "modelo": "Clásica",
       "genero": "unisex",
-      "estado": "Oculto",
+      "estado": "Publicado",
       "fechaPublicacion": "",
       "precio": 15000,
       "cuotas": {
@@ -25,8 +25,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem1-blanca-1.webp"
@@ -36,27 +39,47 @@
           "color": "Negra",
           "stock": {
             "M": 1,
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem1-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem1-roja-1.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "M": 1,
-        "L": 0,
-        "XL": 0
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -84,8 +107,10 @@
           "color": "Negra",
           "stock": {
             "M": 1,
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem2-negra-1.webp"
@@ -94,27 +119,49 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem2-blanca-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem2-color-1.webp",
+            "rem2-color-2.webp"
           ]
         }
       ],
       "colores": [
         "Negra",
-        "Blanca"
+        "Blanca",
+        "Roja"
       ],
       "talles": [
+        "S",
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "M": 1,
-        "L": 0,
-        "XL": 0
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -142,8 +189,10 @@
           "color": "Blanca",
           "stock": {
             "M": 1,
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "S": 1,
+            "XL": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem3-blanca-1.webp"
@@ -153,7 +202,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem3-negra-1.webp"
@@ -162,10 +214,15 @@
         {
           "color": "Roja",
           "stock": {
-            "M": 1
+            "M": 1,
+            "S": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
           },
           "fotos": [
-            "rem3-roja-1.webp"
+            "rem3-roja-1.webp",
+            "rem3-roja-2.webp"
           ]
         }
       ],
@@ -175,14 +232,18 @@
         "Roja"
       ],
       "talles": [
+        "S",
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "M": 2,
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -210,8 +271,10 @@
           "color": "Blanca",
           "stock": {
             "M": 1,
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem4-blanca-1.webp"
@@ -221,26 +284,48 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem4-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem4-color-1.webp",
+            "rem4-color-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "M": 1,
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -268,8 +353,10 @@
           "color": "Blanca",
           "stock": {
             "S": 1,
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem5-blanca-1.webp"
@@ -279,26 +366,48 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem5-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem5-roja-1.webp",
+            "rem5-roja-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
         "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "S": 1,
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -326,7 +435,10 @@
           "color": "Blanca",
           "stock": {
             "L": 1,
-            "XL": 0
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem6-blanca-1.webp"
@@ -335,25 +447,49 @@
         {
           "color": "Negra",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem6-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem6-roja-1.webp",
+            "rem6-roja-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 0
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -367,7 +503,7 @@
       "marca": "NIKE JORDAN",
       "modelo": "Clásica",
       "genero": "unisex",
-      "estado": "Oculto",
+      "estado": "Publicado",
       "fechaPublicacion": "",
       "precio": 15000,
       "cuotas": {
@@ -380,8 +516,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem7-blanca-1.webp"
@@ -390,25 +529,49 @@
         {
           "color": "Negra",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem7-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem7-roja-1.webp",
+            "rem7-roja-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 0,
-        "XL": 0
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -435,8 +598,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem8-blanca-1.webp"
@@ -446,7 +612,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem8-negra-1.webp"
@@ -458,12 +627,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -490,8 +665,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem9-blanca-1.webp"
@@ -501,7 +679,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem9-negra-1.webp"
@@ -513,12 +694,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -545,8 +732,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem10-blanca-1.webp"
@@ -556,24 +746,47 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem10-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem10-rojo-1.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -600,8 +813,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem11-blanca-1.webp"
@@ -611,24 +827,48 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem11-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem11-rojo-1.webp",
+            "rem11-rojo-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -655,8 +895,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem12-blanca-1.webp"
@@ -666,24 +909,47 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem12-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem12-rojo-1.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -710,8 +976,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem13-blanca-1.webp"
@@ -721,24 +990,48 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem13-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem13-rojo-1.webp",
+            "rem13-rojo-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -765,8 +1058,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem14-blanca-1.webp"
@@ -776,24 +1072,48 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem14-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem14-rojo-1.webp",
+            "rem14-rojo-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -820,8 +1140,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem15-blanca-1.webp"
@@ -831,24 +1154,47 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem15-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem15-roja-1.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -875,8 +1221,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem16-blanca-1.webp"
@@ -886,24 +1235,48 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem16-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem16-roja-1.webp",
+            "rem16-roja-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -930,8 +1303,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem17-blanca-1.webp"
@@ -941,24 +1317,47 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem17-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem17-roja-1.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -985,8 +1384,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem18-blanca-1.webp"
@@ -996,24 +1398,47 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem18-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XXL": 1,
+            "XL": 1
+          },
+          "fotos": [
+            "rem18-roja-1.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -1040,8 +1465,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem19-blanca-1.webp"
@@ -1051,7 +1479,10 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem19-negra-1.webp"
@@ -1063,12 +1494,18 @@
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     },
     {
@@ -1095,8 +1532,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem20-blanca-1.webp"
@@ -1106,24 +1546,47 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem20-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem20-roja-1.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -1137,7 +1600,7 @@
       "marca": "NIKE JORDAN",
       "modelo": "Clásica",
       "genero": "unisex",
-      "estado": "Oculto",
+      "estado": "Publicado",
       "fechaPublicacion": "",
       "precio": 15000,
       "cuotas": {
@@ -1150,8 +1613,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem21-blanca-1.webp"
@@ -1160,25 +1626,49 @@
         {
           "color": "Negra",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem21-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem21-roja-1.webp",
+            "rem21-roja-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 0,
-        "XL": 0
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -1205,8 +1695,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem22-blanca-1.webp"
@@ -1216,24 +1709,48 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem22-negro-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem22-roja-1.webp",
+            "rem22-roja-2.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
-        "Negra"
+        "Negra",
+        "Roja"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
       }
     },
     {
@@ -1260,8 +1777,11 @@
         {
           "color": "Blanca",
           "stock": {
-            "L": 0,
-            "XL": 0
+            "L": 1,
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem23-blanca-1.webp"
@@ -1271,24 +1791,359 @@
           "color": "Negra",
           "stock": {
             "L": 1,
-            "XL": 1
+            "XL": 1,
+            "S": 1,
+            "M": 1,
+            "XXL": 1
           },
           "fotos": [
             "rem23-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem23-roja-1.webp"
           ]
         }
       ],
       "colores": [
         "Blanca",
+        "Negra",
+        "Roja"
+      ],
+      "talles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": {
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
+      }
+    },
+    {
+      "id": "rem24",
+      "nombre": "REMERA 23 SEEK",
+      "subtitulo": "",
+      "descripcionCorta": "",
+      "descripcion": "🇮🇹 ¡Comprá en ITALIA INDUMENTARIA con confianza!\n\nEn ITALIA INDUMENTARIA trabajamos para ofrecerte prendas con estilo, comodidad y una excelente relación entre calidad y precio. Seleccionamos nuestra indumentaria pensando en quienes buscan vestirse bien y conseguir productos que valgan la pena.\n\n👕 Calidad y comodidad en cada prenda\n\nNuestras remeras están confeccionadas en algodón peinado 24.1, una tela elegida por su suavidad, comodidad y buena terminación.\n\n¿Qué las hace especiales?\n- Algodón peinado 24.1: una tela suave al tacto, cómoda y agradable para el uso diario.\n- Buena calidad: prendas con una terminación cuidada y una textura confortable.\n- Resistencia: con los cuidados adecuados, la tela ayuda a conservar su forma y apariencia.\n- Comodidad y versatilidad: ideales para combinar con distintos estilos y usar en cualquier ocasión.\n\n📌 Cuidado de las prendas: para ayudar a conservar el talle, la forma y el color, recomendamos lavar con agua fría o a baja temperatura, evitar el calor excesivo y seguir las indicaciones de lavado de la etiqueta.\n\n💵 ¡Pagá al recibir tu pedido!\n\nQueremos que tu compra sea sencilla y cómoda. Podés abonar al momento de recibir tu pedido, según la modalidad de entrega acordada.\n\n🚚 Envíos y entregas\n\nContamos con distintas opciones para que recibas tu compra:\n- Vía Cargo: para realizar envíos a diferentes destinos.\n- Motomensajería: para coordinar entregas según la zona y la disponibilidad.\n- Puntos de encuentro en Zona Oeste: coordinamos un lugar de entrega para que puedas retirar tu pedido personalmente.\n\nConsultanos por los costos, los tiempos estimados y las opciones disponibles para tu ubicación.\n\n📦 Antes de realizar tu compra\n\nTe recomendamos consultar previamente los talles, colores, modelos y disponibilidad de las prendas para elegir la opción que mejor se adapte a vos.\n\nPor el momento, no ofrecemos devoluciones por cambio de opinión ni una garantía comercial adicional. Esto no limita los derechos que te correspondan por ley en casos como productos defectuosos o compras a distancia.\n\n🇮🇹 ITALIA INDUMENTARIA\n\nPrendas para tu día a día, comodidad y estilo a un precio accesible.\n\n¡Gracias por confiar en nosotros y elegir ITALIA INDUMENTARIA!",
+      "categoria": "remeras",
+      "subcategoria": "",
+      "marca": "JORDAN",
+      "modelo": "Clasica",
+      "genero": "unisex",
+      "estado": "Publicado",
+      "fechaPublicacion": "",
+      "precio": 15000,
+      "cuotas": {
+        "tiene": false,
+        "cantidad": 0,
+        "detalle": ""
+      },
+      "fotos": [],
+      "variantes": [
+        {
+          "color": "Blanca",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem24-blanca-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem24-roja-1.webp",
+            "rem24-roja-2.webp"
+          ]
+        },
+        {
+          "color": "Negra",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem24-negra-1.webp"
+          ]
+        }
+      ],
+      "colores": [
+        "Blanca",
+        "Roja",
         "Negra"
       ],
       "talles": [
+        "S",
+        "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "stock": {
-        "L": 1,
-        "XL": 1
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
+      }
+    },
+    {
+      "id": "rem25",
+      "nombre": "REMERA PUMA",
+      "subtitulo": "",
+      "descripcionCorta": "",
+      "descripcion": "🇮🇹 ¡Comprá en ITALIA INDUMENTARIA con confianza!\n\nEn ITALIA INDUMENTARIA trabajamos para ofrecerte prendas con estilo, comodidad y una excelente relación entre calidad y precio. Seleccionamos nuestra indumentaria pensando en quienes buscan vestirse bien y conseguir productos que valgan la pena.\n\n👕 Calidad y comodidad en cada prenda\n\nNuestras remeras están confeccionadas en algodón peinado 24.1, una tela elegida por su suavidad, comodidad y buena terminación.\n\n¿Qué las hace especiales?\n- Algodón peinado 24.1: una tela suave al tacto, cómoda y agradable para el uso diario.\n- Buena calidad: prendas con una terminación cuidada y una textura confortable.\n- Resistencia: con los cuidados adecuados, la tela ayuda a conservar su forma y apariencia.\n- Comodidad y versatilidad: ideales para combinar con distintos estilos y usar en cualquier ocasión.\n\n📌 Cuidado de las prendas: para ayudar a conservar el talle, la forma y el color, recomendamos lavar con agua fría o a baja temperatura, evitar el calor excesivo y seguir las indicaciones de lavado de la etiqueta.\n\n💵 ¡Pagá al recibir tu pedido!\n\nQueremos que tu compra sea sencilla y cómoda. Podés abonar al momento de recibir tu pedido, según la modalidad de entrega acordada.\n\n🚚 Envíos y entregas\n\nContamos con distintas opciones para que recibas tu compra:\n- Vía Cargo: para realizar envíos a diferentes destinos.\n- Motomensajería: para coordinar entregas según la zona y la disponibilidad.\n- Puntos de encuentro en Zona Oeste: coordinamos un lugar de entrega para que puedas retirar tu pedido personalmente.\n\nConsultanos por los costos, los tiempos estimados y las opciones disponibles para tu ubicación.\n\n📦 Antes de realizar tu compra\n\nTe recomendamos consultar previamente los talles, colores, modelos y disponibilidad de las prendas para elegir la opción que mejor se adapte a vos.\n\nPor el momento, no ofrecemos devoluciones por cambio de opinión ni una garantía comercial adicional. Esto no limita los derechos que te correspondan por ley en casos como productos defectuosos o compras a distancia.\n\n🇮🇹 ITALIA INDUMENTARIA\n\nPrendas para tu día a día, comodidad y estilo a un precio accesible.\n\n¡Gracias por confiar en nosotros y elegir ITALIA INDUMENTARIA!",
+      "categoria": "remeras",
+      "subcategoria": "",
+      "marca": "PUMA",
+      "modelo": "Clasica",
+      "genero": "unisex",
+      "estado": "Publicado",
+      "fechaPublicacion": "",
+      "precio": 15000,
+      "cuotas": {
+        "tiene": false,
+        "cantidad": 0,
+        "detalle": ""
+      },
+      "fotos": [],
+      "variantes": [
+        {
+          "color": "Blanca",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem25-blanca-1.webp"
+          ]
+        },
+        {
+          "color": "Negra",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem25-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem25-roja-1.webp",
+            "rem25-roja-2.webp"
+          ]
+        }
+      ],
+      "colores": [
+        "Blanca",
+        "Negra",
+        "Roja"
+      ],
+      "talles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": {
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
+      }
+    },
+    {
+      "id": "rem26",
+      "nombre": "REMERA BOSS 3D",
+      "subtitulo": "",
+      "descripcionCorta": "",
+      "descripcion": "🇮🇹 ¡Comprá en ITALIA INDUMENTARIA con confianza!\n\nEn ITALIA INDUMENTARIA trabajamos para ofrecerte prendas con estilo, comodidad y una excelente relación entre calidad y precio. Seleccionamos nuestra indumentaria pensando en quienes buscan vestirse bien y conseguir productos que valgan la pena.\n\n👕 Calidad y comodidad en cada prenda\n\nNuestras remeras están confeccionadas en algodón peinado 24.1, una tela elegida por su suavidad, comodidad y buena terminación.\n\n¿Qué las hace especiales?\n- Algodón peinado 24.1: una tela suave al tacto, cómoda y agradable para el uso diario.\n- Buena calidad: prendas con una terminación cuidada y una textura confortable.\n- Resistencia: con los cuidados adecuados, la tela ayuda a conservar su forma y apariencia.\n- Comodidad y versatilidad: ideales para combinar con distintos estilos y usar en cualquier ocasión.\n\n📌 Cuidado de las prendas: para ayudar a conservar el talle, la forma y el color, recomendamos lavar con agua fría o a baja temperatura, evitar el calor excesivo y seguir las indicaciones de lavado de la etiqueta.\n\n💵 ¡Pagá al recibir tu pedido!\n\nQueremos que tu compra sea sencilla y cómoda. Podés abonar al momento de recibir tu pedido, según la modalidad de entrega acordada.\n\n🚚 Envíos y entregas\n\nContamos con distintas opciones para que recibas tu compra:\n- Vía Cargo: para realizar envíos a diferentes destinos.\n- Motomensajería: para coordinar entregas según la zona y la disponibilidad.\n- Puntos de encuentro en Zona Oeste: coordinamos un lugar de entrega para que puedas retirar tu pedido personalmente.\n\nConsultanos por los costos, los tiempos estimados y las opciones disponibles para tu ubicación.\n\n📦 Antes de realizar tu compra\n\nTe recomendamos consultar previamente los talles, colores, modelos y disponibilidad de las prendas para elegir la opción que mejor se adapte a vos.\n\nPor el momento, no ofrecemos devoluciones por cambio de opinión ni una garantía comercial adicional. Esto no limita los derechos que te correspondan por ley en casos como productos defectuosos o compras a distancia.\n\n🇮🇹 ITALIA INDUMENTARIA\n\nPrendas para tu día a día, comodidad y estilo a un precio accesible.\n\n¡Gracias por confiar en nosotros y elegir ITALIA INDUMENTARIA!",
+      "categoria": "remeras",
+      "subcategoria": "",
+      "marca": "HUGO BOSS",
+      "modelo": "Clasica",
+      "genero": "unisex",
+      "estado": "Publicado",
+      "fechaPublicacion": "",
+      "precio": 15000,
+      "cuotas": {
+        "tiene": false,
+        "cantidad": 0,
+        "detalle": ""
+      },
+      "fotos": [],
+      "variantes": [
+        {
+          "color": "Negra",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem26-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Blanca",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem26-blanca-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem26-roja-1.webp"
+          ]
+        }
+      ],
+      "colores": [
+        "Negra",
+        "Blanca",
+        "Roja"
+      ],
+      "talles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": {
+        "S": 3,
+        "M": 3,
+        "L": 3,
+        "XL": 3,
+        "XXL": 3
+      }
+    },
+    {
+      "id": "rem27",
+      "nombre": "REMERA HUGO BOSS TACHADA",
+      "subtitulo": "",
+      "descripcionCorta": "",
+      "descripcion": "🇮🇹 ¡Comprá en ITALIA INDUMENTARIA con confianza!\n\nEn ITALIA INDUMENTARIA trabajamos para ofrecerte prendas con estilo, comodidad y una excelente relación entre calidad y precio. Seleccionamos nuestra indumentaria pensando en quienes buscan vestirse bien y conseguir productos que valgan la pena.\n\n👕 Calidad y comodidad en cada prenda\n\nNuestras remeras están confeccionadas en algodón peinado 24.1, una tela elegida por su suavidad, comodidad y buena terminación.\n\n¿Qué las hace especiales?\n- Algodón peinado 24.1: una tela suave al tacto, cómoda y agradable para el uso diario.\n- Buena calidad: prendas con una terminación cuidada y una textura confortable.\n- Resistencia: con los cuidados adecuados, la tela ayuda a conservar su forma y apariencia.\n- Comodidad y versatilidad: ideales para combinar con distintos estilos y usar en cualquier ocasión.\n\n📌 Cuidado de las prendas: para ayudar a conservar el talle, la forma y el color, recomendamos lavar con agua fría o a baja temperatura, evitar el calor excesivo y seguir las indicaciones de lavado de la etiqueta.\n\n💵 ¡Pagá al recibir tu pedido!\n\nQueremos que tu compra sea sencilla y cómoda. Podés abonar al momento de recibir tu pedido, según la modalidad de entrega acordada.\n\n🚚 Envíos y entregas\n\nContamos con distintas opciones para que recibas tu compra:\n- Vía Cargo: para realizar envíos a diferentes destinos.\n- Motomensajería: para coordinar entregas según la zona y la disponibilidad.\n- Puntos de encuentro en Zona Oeste: coordinamos un lugar de entrega para que puedas retirar tu pedido personalmente.\n\nConsultanos por los costos, los tiempos estimados y las opciones disponibles para tu ubicación.\n\n📦 Antes de realizar tu compra\n\nTe recomendamos consultar previamente los talles, colores, modelos y disponibilidad de las prendas para elegir la opción que mejor se adapte a vos.\n\nPor el momento, no ofrecemos devoluciones por cambio de opinión ni una garantía comercial adicional. Esto no limita los derechos que te correspondan por ley en casos como productos defectuosos o compras a distancia.\n\n🇮🇹 ITALIA INDUMENTARIA\n\nPrendas para tu día a día, comodidad y estilo a un precio accesible.\n\n¡Gracias por confiar en nosotros y elegir ITALIA INDUMENTARIA!",
+      "categoria": "remeras",
+      "subcategoria": "",
+      "marca": "HUGO BOSS",
+      "modelo": "Clasica",
+      "genero": "unisex",
+      "estado": "Publicado",
+      "fechaPublicacion": "",
+      "precio": 15000,
+      "cuotas": {
+        "tiene": false,
+        "cantidad": 0,
+        "detalle": ""
+      },
+      "fotos": [],
+      "variantes": [
+        {
+          "color": "Negra",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem27-negra-1.webp"
+          ]
+        },
+        {
+          "color": "Roja",
+          "stock": {
+            "S": 1,
+            "M": 1,
+            "L": 1,
+            "XL": 1,
+            "XXL": 1
+          },
+          "fotos": [
+            "rem27-roja-1.webp"
+          ]
+        }
+      ],
+      "colores": [
+        "Negra",
+        "Roja"
+      ],
+      "talles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": {
+        "S": 2,
+        "M": 2,
+        "L": 2,
+        "XL": 2,
+        "XXL": 2
       }
     }
   ],
