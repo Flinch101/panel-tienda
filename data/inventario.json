@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-03T22:21:00.040Z",
+ "actualizado": "2026-12-03T22:25:02.101Z",
  "estampados": {
   "1-1-13-diesel-negra": 1,
   "1-1-32-grunge-negra": 1,
@@ -59,12 +59,14 @@
   "calvin klein": 9,
   "corteiz": 10,
   "diesel": 8,
+  "guess": 10,
   "hugo boss": 9,
   "jordan": 43,
   "puma": 8
  },
  "tagPin": 20,
  "empaque": {
+  "bolsas": 43,
   "folios": 85,
   "tarjetas": 22
  }
