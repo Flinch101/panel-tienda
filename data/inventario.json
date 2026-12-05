@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-05T02:08:18.755Z",
+ "actualizado": "2026-12-05T17:49:18.994Z",
  "estampados": {
   "12-1-23-jordan-logo-ambas": 2,
   "12-1-30-altologojordan23-ambas": 1,
@@ -18,7 +18,6 @@
   "13-1-11-corteiz-negra": 1,
   "13-1-13-diesel-negra": 1,
   "13-1-15-emblema-negra": 1,
-  "13-1-17-flight-negra": 1,
   "13-1-21-hugo-negra": 2,
   "13-1-24-jordan-negra": 1,
   "13-1-27-jumpan-negra": 1,
@@ -136,7 +135,7 @@
    },
    "negra": {
     "L": 11,
-    "M": 8,
+    "M": 7,
     "S": 7,
     "XL": 8
    }
@@ -166,10 +165,10 @@
   "jordan": 43,
   "puma": 8
  },
- "tagPin": 20,
+ "tagPin": 19,
  "empaque": {
-  "bolsas": 43,
-  "folios": 85,
-  "tarjetas": 22
+  "bolsas": 42,
+  "folios": 84,
+  "tarjetas": 21
  }
 }
