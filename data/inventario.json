@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-05T17:59:05.025Z",
+ "actualizado": "2026-12-07T22:44:54.732Z",
  "estampados": {
   "12-1-23-jordan-logo-ambas": 2,
   "12-1-30-altologojordan23-ambas": 1,
@@ -80,7 +80,7 @@
    "negra": {
     "L": 7,
     "M": 8,
-    "S": 8,
+    "S": 7,
     "XL": 8
    }
   },
@@ -94,7 +94,7 @@
    "negra": {
     "L": 8,
     "M": 8,
-    "S": 8,
+    "S": 7,
     "XL": 8
    }
   },
@@ -136,7 +136,7 @@
    "negra": {
     "L": 11,
     "M": 7,
-    "S": 7,
+    "S": 5,
     "XL": 8
    }
   },
@@ -150,22 +150,22 @@
    "negra": {
     "L": 8,
     "M": 7,
-    "S": 8,
+    "S": 7,
     "XL": 7
    }
   }
  },
  "carton": {
   "armani": 10,
-  "calvin klein": 9,
+  "calvin klein": 8,
   "corteiz": 10,
-  "diesel": 8,
+  "diesel": 7,
   "guess": 10,
   "hugo boss": 9,
-  "jordan": 42,
-  "puma": 8
+  "jordan": 40,
+  "puma": 7
  },
- "tagPin": 19,
+ "tagPin": 14,
  "empaque": {
   "bolsas": 42,
   "folios": 84,
