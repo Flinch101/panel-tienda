@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T16:43:47.776Z",
+ "actualizado": "2026-12-21T19:22:25.793Z",
  "estampados": {
   "12-1-23-jordan-logo-ambas": 2,
   "12-1-30-altologojordan23-ambas": 1,
@@ -111,7 +111,7 @@
     "L": 8,
     "M": 8,
     "S": 8,
-    "XL": 8
+    "XL": 7
    }
   },
   "jordan": {
@@ -125,7 +125,7 @@
     "L": 11,
     "M": 7,
     "S": 5,
-    "XL": 8
+    "XL": 7
    }
   },
   "puma": {
@@ -149,14 +149,14 @@
   "corteiz": 10,
   "diesel": 5,
   "guess": 10,
-  "hugo boss": 9,
-  "jordan": 38,
+  "hugo boss": 8,
+  "jordan": 37,
   "puma": 6
  },
- "tagPin": 6,
+ "tagPin": 2,
  "empaque": {
-  "bolsas": 34,
-  "folios": 76,
+  "bolsas": 33,
+  "folios": 75,
   "tarjetas": 21
  }
 }
