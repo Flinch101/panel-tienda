@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T16:43:40.745Z",
+ "actualizado": "2026-12-21T16:43:47.776Z",
  "estampados": {
   "12-1-23-jordan-logo-ambas": 2,
   "12-1-30-altologojordan23-ambas": 1,
@@ -155,8 +155,8 @@
  },
  "tagPin": 6,
  "empaque": {
-  "bolsas": 37,
-  "folios": 79,
+  "bolsas": 34,
+  "folios": 76,
   "tarjetas": 21
  }
 }
