@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-24T16:28:07.840Z",
+ "actualizado": "2026-12-24T16:28:32.246Z",
  "estampados": {
   "12-1-23-jordan-logo-ambas": 2,
   "12-1-30-altologojordan23-ambas": 1,
@@ -44,7 +44,12 @@
   "23-1-6-armani-rojoyblanco": 1,
   "23-1-7-bmw-mortorsport-blanca": 1
  },
- "remeras": {},
+ "remeras": {
+  "negra": {
+   "M": 2,
+   "S": 1
+  }
+ },
  "cuello": {
   "amiri": {
    "blanca": {
